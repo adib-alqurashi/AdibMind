@@ -175,15 +175,15 @@ Source: [Lecture 1 video](https://youtu.be/E8kMWobEoXI)
 
 - Method = function attached to a value → `value.method()`
 
-|Method|Does|
-|---|---|
-|`.upper()`|ALL UPPERCASE|
-|`.lower()`|all lowercase|
-|`.title()`|Capitalize Each Word|
-|`.strip()`|Remove spaces at both ends → `" python "` → `"python"`|
-|`.replace(a, b)`|Replace a with b → `"050-123-4567".replace("-", " ")`|
-|`.isnumeric()`|`True` only if all digits (no `-`, no `.`)|
-|`len(s)`|Number of characters (function, not method)|
+| Method           | Does                                                   |
+| ---------------- | ------------------------------------------------------ |
+| `.upper()`       | ALL UPPERCASE                                          |
+| `.lower()`       | all lowercase                                          |
+| `.title()`       | Capitalize Each Word                                   |
+| `.strip()`       | Remove spaces at both ends → `" python "` → `"python"` |
+| `.replace(a, b)` | Replace a with b → `"050-123-4567".replace("-", " ")`  |
+| `.isnumeric()`   | `True` only if all digits (no `-`, no `.`)             |
+| `len(s)`         | Number of characters (function, not method)            |
 
 - Chained methods run left → right → `raw.strip().lower()` = strip first, then lower
 
