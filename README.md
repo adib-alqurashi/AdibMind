@@ -1,6 +1,6 @@
 # Adib's Mind
 
-> A second brain for mathematics, code and machine learning, built in Obsidian and partly written by hand.
+> A second brain for  code and machine learning, built in Obsidian  
 
 This is where my learning lives: the courses I take, the problems I work through, the articles I write, and the ideas I'm still chasing. Everything is plain Markdown, LaTeX and handwritten Excalidraw boards, so it stays readable anywhere and lasts.
 
